@@ -23,7 +23,7 @@ export const createListingService = async (userId: string, data: CreateListingTy
     // Upload the artwork
     const uploaded = await cloudinary.uploader.upload(
       data.artworkUrl, {
-      folder: "printify-ai/artworks",
+      folder: "printmuse/artworks",
       resource_type: "image"
     }
     )
@@ -170,7 +170,7 @@ export const generateArtworkService = async (prompt: string) => {
 
     const uploadImg = await cloudinary.uploader.upload(
       `data:image/png;base64,${image.base64}`, {
-      folder: "printify-ai/artworks",
+      folder: "printmuse/artworks",
       resource_type: "image"
     })
 
@@ -192,7 +192,7 @@ export const generateArtworkService = async (prompt: string) => {
 
     const finalUpload = await cloudinary.uploader.upload(
       `data:image/png;base64,${bgBuffer.toString("base64")}`, {
-      folder: "printify-ai/artworks",
+      folder: "printmuse/artworks",
       resource_type: "image"
     }
     )

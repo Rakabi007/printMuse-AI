@@ -15,7 +15,7 @@ const Logo = ({ isCollapsed = false, className }: { isCollapsed?: boolean, class
                 isCollapsed ? "hidden" : "block",
                 className
             )}>
-                Printify
+                PrintMuse
             </span>
         </Link>
     )

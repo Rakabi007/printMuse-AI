@@ -1,4 +1,4 @@
-# 🎨 Printify AI — Full-Stack AI-Powered Print-on-Demand Platform
+# 🎨 PrintMuse — Full-Stack AI-Powered Print-on-Demand Platform
 
 > A production-grade MERN stack application that enables users to generate AI artwork from natural language prompts, customize designs on real product mockups using a live canvas editor, and sell custom-printed apparel through a complete e-commerce checkout flow powered by Stripe.
 
@@ -430,7 +430,7 @@ The system prompt includes contextual style guides that adapt based on the user'
 Built on **Better Auth** with server-side session management:
 
 - **Providers**: Email/password (min 6 chars, bcrypt hashing) + Google OAuth
-- **Session Cookies**: Custom prefixed (`printify-ai`) with named session token (`printify_session_token`)
+- **Session Cookies**: Custom prefixed (`printmuse`) with named session token (`printmuse_session_token`)
 - **Database Adapter**: MongoDB via `better-auth/adapters/mongodb` using the active Mongoose connection
 - **Plugins**: OpenAPI (API documentation) + JWT (token-based auth support)
 - **Frontend**: `better-auth/react` client with `@daveyplate/better-auth-ui` components for pre-built auth forms
@@ -581,7 +581,7 @@ npm start
 | `NODE_ENV` | Environment mode | `development` / `production` |
 | `PORT` | Server port | `8000` |
 | `BASE_URL` | Public-facing backend URL | `https://your-app.onrender.com` |
-| `MONGO_URI` | MongoDB connection string | `mongodb+srv://user:pass@cluster.mongodb.net/printify` |
+| `MONGO_URI` | MongoDB connection string | `mongodb+srv://user:pass@cluster.mongodb.net/printmuse` |
 | `BETTER_AUTH_SECRET` | Auth encryption secret | Random 32+ char string |
 | `BETTER_AUTH_URL` | Backend base URL for auth | `http://localhost:8000` |
 | `GOOGLE_CLIENT_ID` | Google OAuth client ID | From Google Cloud Console |
@@ -751,6 +751,6 @@ If this project helps you, you can support the original creator's work:
 
 ## 📺 Watch the Full Build
 
-> In this video, you'll build **Printify AI**, an AI-powered Print-on-Demand platform from scratch. Users can generate artwork from prompts, customize designs in a live editor, preview them on real mockups, and complete purchases with a full checkout system.
+> In this video, you'll build **PrintMuse**, an AI-powered Print-on-Demand platform from scratch. Users can generate artwork from prompts, customize designs in a live editor, preview them on real mockups, and complete purchases with a full checkout system.
 
 👉 [Watch the Full Tutorial](https://www.youtube.com/watch?v=YOUR_VIDEO_LINK)

@@ -35,10 +35,10 @@ export const getAuth = () => {
       database: {
         generateId: false //_id
       },
-      cookiePrefix: "printify-ai",
+      cookiePrefix: "printmuse",
       cookies: {
         session_token: {
-          name: "printify_session_token",
+          name: "printmuse_session_token",
         },
       }
     },
